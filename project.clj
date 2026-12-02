@@ -16,7 +16,7 @@
              }
 
 
-  :dependencies [[org.clojure/clojure "1.12.7"]
+  :dependencies [[org.clojure/clojure "1.12.8"]
                  [org.clojure/tools.logging "1.3.2"]]
 
 
